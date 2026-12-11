@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #5a315f;
+  font-family: Arial, sans-serif;
+}
+
+#drum-machine {
+  background: #2f2f5b;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+}
+
+#display {
+  background: #f6aaaa;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  min-width: 250px;
+}
+
+#pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  gap: 10px;
+}
+
+.drum-pad {
+  height: 80px;
+  border: none;
+  border-radius: 10px;
+  background: #e232b3;
+  color: white;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.drum-pad:active {
+  background: #34ace0;
+}
